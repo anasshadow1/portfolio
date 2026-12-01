@@ -1,397 +1,464 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anas Fatihi | Cybersecurity, AI &amp; Web Development</title>
-    <meta name="description" content="Portfolio of Anas Fatihi from Morocco: cybersecurity, artificial intelligence and web development. Training at SOLICODE." />
-    <meta name="author" content="Anas Fatihi" />
-    <meta name="theme-color" content="#080b12" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Anas Fatihi | Exploring Technology. Building Secure Digital Futures." />
-    <meta property="og:description" content="Cybersecurity, Artificial Intelligence and Web Development." />
-    <!-- Inline favicon (AF), no extra file needed -->
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080b12'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='%2300e5a8' font-family='Arial' font-weight='bold'%3EAF%3C/text%3E%3C/svg%3E" />
-    <!-- Fonts are optional: if they fail to load, system fonts are used -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="Assets/app.css" />
-  </head>
 
-  <body>
-    <div id="progress"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anas Fatihi | Cybersecurity, AI &amp; Web Development</title>
+  <meta name="description"
+    content="Portfolio of Anas Fatihi from Morocco: cybersecurity, artificial intelligence and web development. Training at SOLICODE." />
+  <meta name="author" content="Anas Fatihi" />
+  <meta name="theme-color" content="#080b12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Anas Fatihi | Exploring Technology. Building Secure Digital Futures." />
+  <meta property="og:description" content="Cybersecurity, Artificial Intelligence and Web Development." />
+  <!-- Inline favicon (AF), no extra file needed -->
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080b12'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='%2300e5a8' font-family='Arial' font-weight='bold'%3EAF%3C/text%3E%3C/svg%3E" />
+  <!-- Fonts are optional: if they fail to load, system fonts are used -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="Assets/app.css" />
+</head>
 
-    <!-- ================= NAVIGATION ================= -->
-    <header class="nav">
-      <div class="container nav-inner">
-        <a href="#home" class="logo">ANAS<span>.</span>FATIHI</a>
-        <nav class="nav-links" id="navLinks">
-          <a href="#about">About</a>
-          <a href="#cybersecurity">Cybersecurity</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#education">Education</a>
-          <a href="#creator">Creator</a>
-          <a href="#goals">Goals</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+<body>
+  <div id="progress"></div>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">ANAS<span>.</span>FATIHI</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#cybersecurity">Cybersecurity</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#creator">Creator</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HOME ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="status"><span class="dot"></span> Morocco &middot; Student at SOLICODE</div>
+          <h1>ANAS<br /><span>FATİHI</span></h1>
+          <p class="headline">Exploring Technology. Building Secure Digital Futures.</p>
+          <p class="sub">Cybersecurity | Artificial Intelligence | Web Development</p>
+          <div class="btns">
+            <a href="#projects" class="btn primary">View My Projects</a>
+            <a href="#education" class="btn">Explore My Journey</a>
+            <a href="#contact" class="btn">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- decorative terminal -->
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal-bar"><i></i><i></i><i></i></div>
+          <div class="terminal-body">
+            <p><b>anas@learning</b>:~$ whoami</p>
+            <p>student / web developer / security enthusiast</p>
+            <p><b>anas@learning</b>:~$ cat focus.txt</p>
+            <p><em>web security</em>, <em>networks</em>, <em>AI</em></p>
+            <p><b>anas@learning</b>:~$ status</p>
+            <p>learning every day<span class="cursor"></span></p>
+          </div>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <!-- ================= 1. HOME ================= -->
-      <section class="hero" id="home">
-        <div class="container hero-grid">
-          <div>
-            <div class="status"><span class="dot"></span> Morocco &middot; Student at SOLICODE</div>
-            <h1>ANAS<br /><span>FATİHI</span></h1>
-            <p class="headline">Exploring Technology. Building Secure Digital Futures.</p>
-            <p class="sub">Cybersecurity | Artificial Intelligence | Web Development</p>
-            <div class="btns">
-              <a href="#projects" class="btn primary">View My Projects</a>
-              <a href="#education" class="btn">Explore My Journey</a>
-              <a href="#contact" class="btn">Contact Me</a>
-            </div>
-          </div>
-
-          <!-- decorative terminal -->
-          <div class="terminal" aria-hidden="true">
-            <div class="terminal-bar"><i></i><i></i><i></i></div>
-            <div class="terminal-body">
-              <p><b>anas@learning</b>:~$ whoami</p>
-              <p>student / web developer / security enthusiast</p>
-              <p><b>anas@learning</b>:~$ cat focus.txt</p>
-              <p><em>web security</em>, <em>networks</em>, <em>AI</em></p>
-              <p><b>anas@learning</b>:~$ status</p>
-              <p>learning every day<span class="cursor"></span></p>
-            </div>
-          </div>
+    <!-- ================= 2. ABOUT ================= -->
+    <section class="section reveal" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">01 / About me</p>
+          <h2>Curious about how technology works, and how to keep it safe.</h2>
         </div>
-      </section>
-
-      <!-- ================= 2. ABOUT ================= -->
-      <section class="section reveal" id="about">
-        <div class="container two-col">
-          <div>
-            <p class="eyebrow">01 / About me</p>
-            <h2>Curious about how technology works, and how to keep it safe.</h2>
-          </div>
-          <div class="about-text">
-            <!-- EDIT: write this in your own voice if you want -->
-            <p>I am <strong>Anas Fatihi</strong>, from Morocco. I hold a Baccalaureate and I am developing my skills at <strong>SOLICODE</strong>, where I learn web development.</p>
-            <p>What drives me is the link between building and protecting: I like creating web applications, and I like understanding how they can be attacked so they can be defended. <strong>Cybersecurity</strong> and <strong>artificial intelligence</strong> are the two fields I follow most closely.</p>
-            <p>I learn continuously, through training, online platforms and personal projects. My ambition is an international career in technology and cybersecurity, and to become an advocate for both in Morocco.</p>
-          </div>
+        <div class="about-text">
+          <!-- EDIT: write this in your own voice if you want -->
+          <p>I am <strong>Anas Fatihi</strong>, from Morocco. I hold a Baccalaureate and I am developing my skills at
+            <strong>SOLICODE</strong>, where I learn web development.</p>
+          <p>What drives me is the link between building and protecting: I like creating web applications, and I like
+            understanding how they can be attacked so they can be defended. <strong>Cybersecurity</strong> and
+            <strong>artificial intelligence</strong> are the two fields I follow most closely.</p>
+          <p>I learn continuously, through training, online platforms and personal projects. My ambition is an
+            international career in technology and cybersecurity, and to become an advocate for both in Morocco.</p>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ================= 3. CYBERSECURITY ================= -->
-      <section class="section alt reveal" id="cybersecurity">
-        <div class="container">
-          <p class="eyebrow">02 / Cybersecurity</p>
-          <h2>My cybersecurity direction</h2>
-          <p class="lead">These are the areas I am interested in and learning about. They describe where I am heading, not a level of mastery.</p>
-
-          <div class="grid g4">
-            <div class="card"><h3>Web Security</h3><p>How web applications are attacked and protected.</p></div>
-            <div class="card"><h3>Network Security</h3><p>Understanding networks in order to secure them.</p></div>
-            <div class="card"><h3>Ethical Hacking</h3><p>Testing systems legally and responsibly.</p></div>
-            <div class="card"><h3>Penetration Testing</h3><p>Finding weaknesses before attackers do.</p></div>
-            <div class="card"><h3>Digital Forensics</h3><p>Investigating what happened after an incident.</p></div>
-            <div class="card"><h3>Cryptography</h3><p>The math behind secure communication.</p></div>
-            <div class="card"><h3>Reverse Engineering</h3><p>Understanding how software works from the inside.</p></div>
-            <div class="card"><h3>Pwn / Binary Exploitation</h3><p>Memory-level vulnerabilities in programs.</p></div>
-            <div class="card"><h3>OSINT</h3><p>Open-source intelligence gathering.</p></div>
-            <div class="card"><h3>Cloud Security</h3><p>Protecting systems that run in the cloud.</p></div>
-            <div class="card"><h3>Blockchain Security</h3><p>Security of blockchain-based systems.</p></div>
-          </div>
-
-          <p class="label">Tools I am interested in</p>
-          <div class="tags">
-            <span class="tag blue">Nmap</span><span class="tag blue">Wireshark</span><span class="tag blue">Burp Suite</span>
-            <span class="tag blue">Maltego</span><span class="tag blue">Gobuster</span><span class="tag blue">Netcat</span><span class="tag blue">cURL</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 4. TECHNICAL INTERESTS ================= -->
-      <section class="section reveal" id="interests">
-        <div class="container">
-          <p class="eyebrow">03 / Technical interests</p>
-          <h2>Where technology and security meet</h2>
-          <p class="lead">The questions I like to read about, discuss and explore.</p>
-          <div class="grid g3">
-            <div class="card">
-              <h3>AI-powered cyberattacks</h3>
-              <p>How artificial intelligence changes the way attacks are built and how defenders can respond.</p>
-            </div>
-            <div class="card">
-              <h3>Critical infrastructure protection</h3>
-              <p>Keeping essential services such as energy, transport and health systems safe from digital threats.</p>
-            </div>
-            <div class="card">
-              <h3>Technology &amp; innovation</h3>
-              <p>New tools, new ideas, and how they can create opportunities for young people in Morocco.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 5. SKILLS ================= -->
-      <section class="section alt reveal" id="skills">
-        <div class="container">
-          <p class="eyebrow">04 / Skills &amp; technologies</p>
-          <h2>What I work with and what I explore</h2>
-          <p class="lead">Grouped by category, with no percentages. I separate what I am learning in training from what I have only explored so far.</p>
-
-          <div class="grid g3">
-            <div class="card">
-              <h3>Web development</h3>
-              <p style="margin-bottom:14px">Learning at SOLICODE</p>
-              <div class="tags">
-                <span class="tag green">HTML5</span><span class="tag green">CSS3</span><span class="tag green">JavaScript</span>
-                <span class="tag green">PHP</span><span class="tag green">Node.js</span><span class="tag green">Express.js</span>
-                <span class="tag green">SQLite</span><span class="tag green">Git / GitHub</span>
-              </div>
-            </div>
-            <div class="card">
-              <h3>Systems &amp; security basics</h3>
-              <p style="margin-bottom:14px">Explored and discussed</p>
-              <div class="tags">
-                <span class="tag">Linux</span><span class="tag">Kali Linux</span><span class="tag">Networking</span>
-                <span class="tag">Python</span><span class="tag">Web application security</span>
-              </div>
-            </div>
-            <div class="card">
-              <h3>Security tools</h3>
-              <p style="margin-bottom:14px">Tools of interest</p>
-              <div class="tags">
-                <span class="tag blue">Nmap</span><span class="tag blue">Wireshark</span><span class="tag blue">Burp Suite</span>
-                <span class="tag blue">Maltego</span><span class="tag blue">Gobuster</span><span class="tag blue">Netcat</span><span class="tag blue">cURL</span>
-              </div>
-            </div>
-          </div>
-          <p class="note">// Listing a tool means I am learning it or interested in it. It is not a claim of professional mastery.</p>
-        </div>
-      </section>
-
-      <!-- ================= 6. PROJECTS ================= -->
-      <section class="section reveal" id="projects">
-        <div class="container">
-          <p class="eyebrow">05 / Projects</p>
-          <h2>Things I am building</h2>
-          <p class="lead">Click "Show details" on a card to see more.</p>
-
-          <div class="grid g3">
-            <!-- PROJECT 01 -->
-            <article class="card project">
-              <p class="num">PROJECT 01</p>
-              <h3>Smart Body Life</h3>
-              <p class="concept">"Your Intelligence + Your Body + Your Life"</p>
-              <p>An AI-powered fitness and lifestyle platform.</p>
-              <div class="tags"><span class="tag green">AI</span><span class="tag">Fitness</span><span class="tag">Lifestyle</span></div>
-              <div class="details">
-                <ul>
-                  <li>AI-powered fitness assistance</li>
-                  <li>Workouts and fitness tracking</li>
-                  <li>Nutrition</li>
-                  <li>Running</li>
-                  <li>Smartwatch integration</li>
-                  <li>Personal goals</li>
-                  <li>Rewards and coins</li>
-                  <li>Social interaction</li>
-                </ul>
-              </div>
-              <button class="toggle" aria-expanded="false">+ Show details</button>
-              <a class="link" data-link="smartBodyLife">Add your link</a>
-            </article>
-
-            <!-- PROJECT 02 -->
-            <article class="card project">
-              <p class="num">PROJECT 02</p>
-              <h3>FitPro</h3>
-              <p class="concept">Fitness web application</p>
-              <p>A web application where users register, log in and follow their workouts.</p>
-              <div class="tags">
-                <span class="tag blue">Node.js</span><span class="tag blue">Express.js</span><span class="tag blue">SQLite</span>
-                <span class="tag blue">bcrypt</span><span class="tag blue">express-session</span>
-              </div>
-              <div class="details">
-                <ul>
-                  <li>Login and registration</li>
-                  <li>User authentication</li>
-                  <li>Dashboard</li>
-                  <li>Workout tracking</li>
-                </ul>
-              </div>
-              <button class="toggle" aria-expanded="false">+ Show details</button>
-              <a class="link" data-link="fitpro">Add your link</a>
-            </article>
-
-            <!-- PROJECT 03 -->
-            <article class="card project">
-              <p class="num">PROJECT 03</p>
-              <h3>Personal Portfolio</h3>
-              <p class="concept">This website</p>
-              <p>A professional website to showcase my identity, projects, technology interests and professional development.</p>
-              <div class="tags"><span class="tag green">HTML5</span><span class="tag green">CSS3</span><span class="tag green">JavaScript</span></div>
-              <div class="details">
-                <ul>
-                  <li>Responsive on mobile, tablet and desktop</li>
-                  <li>Dark interface with smooth animations</li>
-                  <li>All content editable in one place</li>
-                </ul>
-              </div>
-              <button class="toggle" aria-expanded="false">+ Show details</button>
-              <a class="link" data-link="portfolio">Add your link</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 7. EDUCATION ================= -->
-      <section class="section alt reveal" id="education">
-        <div class="container two-col">
-          <div>
-            <p class="eyebrow">06 / Education</p>
-            <h2>My journey so far</h2>
-            <p class="lead" style="margin-bottom:0">Where I study and where I am going.</p>
-          </div>
-          <div class="timeline">
-            <div class="item">
-              <p class="when">[ADD YEARS]</p>
-              <h3>SOLICODE, Morocco</h3>
-              <p>Training in web development: HTML5, CSS3, JavaScript, PHP, Node.js, Express.js, SQLite and Git/GitHub.</p>
-            </div>
-            <div class="item">
-              <p class="when">[ADD YEAR]</p>
-              <h3>Baccalaureate (Bac)</h3>
-              <p>Secondary school diploma, Morocco. <!-- EDIT: add your stream/option if you want --></p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 8. CERTIFICATIONS & LEARNING ================= -->
-      <section class="section reveal" id="learning">
-        <div class="container">
-          <p class="eyebrow">07 / Certifications &amp; learning</p>
-          <h2>How I keep learning</h2>
-
-          <div class="two-col" style="margin-top:32px">
-            <div>
-              <p class="label" style="margin-top:0">Certifications</p>
-              <div class="empty-box">
-                No certifications to show yet. They will appear here only once I have earned them.
-                <!-- EDIT: add a certification here only when you have the proof -->
-              </div>
-            </div>
-            <div>
-              <p class="label" style="margin-top:0">Learning platforms</p>
-              <div class="tags">
-                <span class="tag">Cisco Networking Academy</span><span class="tag">TryHackMe</span><span class="tag">Hack The Box Academy</span>
-                <span class="tag">Fortinet Training Institute</span><span class="tag">Hacker101</span><span class="tag">Mahara-Tech</span>
-              </div>
-              <p class="note">// Platforms I learn with. A platform in this list is not a certificate.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 9. CONTENT CREATION (separate identity) ================= -->
-      <section class="section creator reveal" id="creator">
-        <div class="container two-col">
-          <div>
-            <span class="separator-note">Separate identity &middot; gaming &amp; content</span>
-            <p class="eyebrow">08 / Content creation</p>
-            <h2>Endure_AN10</h2>
-            <p class="lead" style="margin-bottom:24px">Outside of cybersecurity and development, I have a creative side: gaming and digital content. It is a separate brand from my professional profile.</p>
-
-            <p class="label">Content interests</p>
-            <div class="tags">
-              <span class="tag">Gaming</span><span class="tag">Gameplay</span><span class="tag">Reactions</span><span class="tag">Storytime</span>
-              <span class="tag">Lifestyle</span><span class="tag">Vlogs</span><span class="tag">Gaming competitions</span>
-              <span class="tag">Live streaming</span><span class="tag">Technology content</span>
-            </div>
-
-            <p class="label">Platforms</p>
-            <div class="contact-row"><span class="k">YouTube</span><a data-link="youtube">Add your link</a></div>
-            <div class="contact-row"><span class="k">Instagram</span><a data-link="creatorInstagram">Add your link</a></div>
-            <div class="contact-row"><span class="k">TikTok</span><a data-link="tiktok">Add your link</a></div>
-            <div class="contact-row"><span class="k">Kick</span><a data-link="kick">Add your link</a></div>
-            <div class="contact-row"><span class="k">Twitch</span><a data-link="twitch">Add your link</a></div>
-          </div>
-          <img class="creator-img" src="Assets/images/endure-an10.jpg" alt="Endure AN10 gaming brand portrait" loading="lazy" />
-        </div>
-      </section>
-
-      <!-- ================= 10. INTERNATIONAL GOALS ================= -->
-      <section class="section reveal" id="goals">
-        <div class="container">
-          <p class="eyebrow">09 / International goals</p>
-          <h2>Where I want to go</h2>
-          <p class="lead">These are goals and interests. I do not claim any qualification, selection or job that I have not obtained.</p>
-
-          <div class="two-col">
-            <div>
-              <p class="label" style="margin-top:0">Roles I am aiming for</p>
-              <div class="tags">
-                <span class="tag green">Junior Cybersecurity Analyst</span><span class="tag green">SOC Analyst - Level 1</span>
-                <span class="tag green">Cybersecurity Intern</span><span class="tag green">Junior IT Support Specialist</span>
-                <span class="tag green">Junior Web Developer</span><span class="tag green">Ethical Hacker</span>
-                <span class="tag green">Penetration Tester</span>
-              </div>
-
-              <p class="label">Community &amp; events</p>
-              <ul class="checklist">
-                <li>International technology events and conferences</li>
-                <li>Cybersecurity competitions</li>
-                <li>AI and cybersecurity discussions</li>
-                <li>International learning opportunities</li>
-                <li>Youth opportunities in Morocco</li>
-                <li>MEDays Forum: a space where I follow questions about AI-powered cyberattacks and critical infrastructure protection</li>
-              </ul>
-            </div>
-            <div>
-              <p class="label" style="margin-top:0">Long-term goals</p>
-              <ul class="checklist">
-                <li>Develop advanced cybersecurity skills</li>
-                <li>Take part in international cybersecurity competitions</li>
-                <li>Explore the International Cybersecurity Olympiad (ICO) 2027</li>
-                <li>Build a career in cybersecurity and technology</li>
-                <li>Become a Technology and Cybersecurity Advocate</li>
-                <li>Represent Morocco in international technology opportunities</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= 11. CONTACT ================= -->
-      <section class="section alt reveal" id="contact">
-        <div class="container" style="max-width:760px">
-          <p class="eyebrow">10 / Contact</p>
-          <h2>Let us talk</h2>
-          <p class="lead">Interested in technology, cybersecurity or a collaboration? Reach out.</p>
-
-          <div class="contact-row"><span class="k">Email</span><a data-link="email">anasfatihi109@gmail.com</a></div>
-          <div class="contact-row"><span class="k">LinkedIn</span><a data-link="linkedin">Anas Fatihi</a></div>
-          <div class="contact-row"><span class="k">GitHub</span><a data-link="github" href="https://github.com/samorayanas84-create">Samoray Anas</a></div>
-          <div class="contact-row"><span class="k">Instagram</span><a data-link="instagram">Add your link</a></div>
-          <p class="note">// To show your real links, edit the CONFIG block at the top of Assets/app.js</p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
+    <!-- ================= 3. CYBERSECURITY ================= -->
+    <section class="section alt reveal" id="cybersecurity">
       <div class="container">
-        <span>&copy; <span id="year"></span> Anas Fatihi</span>
-        <span>Morocco &middot; Cybersecurity | AI | Web Development</span>
-      </div>
-    </footer>
+        <p class="eyebrow">02 / Cybersecurity</p>
+        <h2>My cybersecurity direction</h2>
+        <p class="lead">These are the areas I am interested in and learning about. They describe where I am heading, not
+          a level of mastery.</p>
 
-    <script type="module" src="Assets/app.js"></script>
-  </body>
+        <div class="grid g4">
+          <div class="card">
+            <h3>Web Security</h3>
+            <p>How web applications are attacked and protected.</p>
+          </div>
+          <div class="card">
+            <h3>Network Security</h3>
+            <p>Understanding networks in order to secure them.</p>
+          </div>
+          <div class="card">
+            <h3>Ethical Hacking</h3>
+            <p>Testing systems legally and responsibly.</p>
+          </div>
+          <div class="card">
+            <h3>Penetration Testing</h3>
+            <p>Finding weaknesses before attackers do.</p>
+          </div>
+          <div class="card">
+            <h3>Digital Forensics</h3>
+            <p>Investigating what happened after an incident.</p>
+          </div>
+          <div class="card">
+            <h3>Cryptography</h3>
+            <p>The math behind secure communication.</p>
+          </div>
+          <div class="card">
+            <h3>Reverse Engineering</h3>
+            <p>Understanding how software works from the inside.</p>
+          </div>
+          <div class="card">
+            <h3>Pwn / Binary Exploitation</h3>
+            <p>Memory-level vulnerabilities in programs.</p>
+          </div>
+          <div class="card">
+            <h3>OSINT</h3>
+            <p>Open-source intelligence gathering.</p>
+          </div>
+          <div class="card">
+            <h3>Cloud Security</h3>
+            <p>Protecting systems that run in the cloud.</p>
+          </div>
+          <div class="card">
+            <h3>Blockchain Security</h3>
+            <p>Security of blockchain-based systems.</p>
+          </div>
+        </div>
+
+        <p class="label">Tools I am interested in</p>
+        <div class="tags">
+          <span class="tag blue">Nmap</span><span class="tag blue">Wireshark</span><span class="tag blue">Burp
+            Suite</span>
+          <span class="tag blue">Maltego</span><span class="tag blue">Gobuster</span><span
+            class="tag blue">Netcat</span><span class="tag blue">cURL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. TECHNICAL INTERESTS ================= -->
+    <section class="section reveal" id="interests">
+      <div class="container">
+        <p class="eyebrow">03 / Technical interests</p>
+        <h2>Where technology and security meet</h2>
+        <p class="lead">The questions I like to read about, discuss and explore.</p>
+        <div class="grid g3">
+          <div class="card">
+            <h3>AI-powered cyberattacks</h3>
+            <p>How artificial intelligence changes the way attacks are built and how defenders can respond.</p>
+          </div>
+          <div class="card">
+            <h3>Critical infrastructure protection</h3>
+            <p>Keeping essential services such as energy, transport and health systems safe from digital threats.</p>
+          </div>
+          <div class="card">
+            <h3>Technology &amp; innovation</h3>
+            <p>New tools, new ideas, and how they can create opportunities for young people in Morocco.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. SKILLS ================= -->
+    <section class="section alt reveal" id="skills">
+      <div class="container">
+        <p class="eyebrow">04 / Skills &amp; technologies</p>
+        <h2>What I work with and what I explore</h2>
+        <p class="lead">Grouped by category, with no percentages. I separate what I am learning in training from what I
+          have only explored so far.</p>
+
+        <div class="grid g3">
+          <div class="card">
+            <h3>Web development</h3>
+            <p style="margin-bottom:14px">Learning at SOLICODE</p>
+            <div class="tags">
+              <span class="tag green">HTML5</span><span class="tag green">CSS3</span><span
+                class="tag green">JavaScript</span>
+              <span class="tag green">PHP</span><span class="tag green">Node.js</span><span
+                class="tag green">Express.js</span>
+              <span class="tag green">SQLite</span><span class="tag green">Git / GitHub</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Systems &amp; security basics</h3>
+            <p style="margin-bottom:14px">Explored and discussed</p>
+            <div class="tags">
+              <span class="tag">Linux</span><span class="tag">Kali Linux</span><span class="tag">Networking</span>
+              <span class="tag">Python</span><span class="tag">Web application security</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Security tools</h3>
+            <p style="margin-bottom:14px">Tools of interest</p>
+            <div class="tags">
+              <span class="tag blue">Nmap</span><span class="tag blue">Wireshark</span><span class="tag blue">Burp
+                Suite</span>
+              <span class="tag blue">Maltego</span><span class="tag blue">Gobuster</span><span
+                class="tag blue">Netcat</span><span class="tag blue">cURL</span>
+            </div>
+          </div>
+        </div>
+        <p class="note">// Listing a tool means I am learning it or interested in it. It is not a claim of professional
+          mastery.</p>
+      </div>
+    </section>
+
+    <!-- ================= 6. PROJECTS ================= -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <p class="eyebrow">05 / Projects</p>
+        <h2>Things I am building</h2>
+        <p class="lead">Click "Show details" on a card to see more.</p>
+
+        <div class="grid g3">
+          <!-- PROJECT 01 -->
+          <article class="card project">
+            <p class="num">PROJECT 01</p>
+            <h3>Smart Body Life</h3>
+            <p class="concept">"Your Intelligence + Your Body + Your Life"</p>
+            <p>An AI-powered fitness and lifestyle platform.</p>
+            <div class="tags"><span class="tag green">AI</span><span class="tag">Fitness</span><span
+                class="tag">Lifestyle</span></div>
+            <div class="details">
+              <ul>
+                <li>AI-powered fitness assistance</li>
+                <li>Workouts and fitness tracking</li>
+                <li>Nutrition</li>
+                <li>Running</li>
+                <li>Smartwatch integration</li>
+                <li>Personal goals</li>
+                <li>Rewards and coins</li>
+                <li>Social interaction</li>
+              </ul>
+            </div>
+            <button class="toggle" aria-expanded="false">+ Show details</button>
+            <a class="link" data-link="smartBodyLife">Add your link</a>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="card project">
+            <p class="num">PROJECT 02</p>
+            <h3>FitPro</h3>
+            <p class="concept">Fitness web application</p>
+            <p>A web application where users register, log in and follow their workouts.</p>
+            <div class="tags">
+              <span class="tag blue">Node.js</span><span class="tag blue">Express.js</span><span
+                class="tag blue">SQLite</span>
+              <span class="tag blue">bcrypt</span><span class="tag blue">express-session</span>
+            </div>
+            <div class="details">
+              <ul>
+                <li>Login and registration</li>
+                <li>User authentication</li>
+                <li>Dashboard</li>
+                <li>Workout tracking</li>
+              </ul>
+            </div>
+            <button class="toggle" aria-expanded="false">+ Show details</button>
+            <a class="link" data-link="fitpro">Add your link</a>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="card project">
+            <p class="num">PROJECT 03</p>
+            <h3>Personal Portfolio</h3>
+            <p class="concept">This website</p>
+            <p>A professional website to showcase my identity, projects, technology interests and professional
+              development.</p>
+            <div class="tags"><span class="tag green">HTML5</span><span class="tag green">CSS3</span><span
+                class="tag green">JavaScript</span></div>
+            <div class="details">
+              <ul>
+                <li>Responsive on mobile, tablet and desktop</li>
+                <li>Dark interface with smooth animations</li>
+                <li>All content editable in one place</li>
+              </ul>
+            </div>
+            <button class="toggle" aria-expanded="false">+ Show details</button>
+            <a class="link" data-link="portfolio">Add your link</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. EDUCATION ================= -->
+    <section class="section alt reveal" id="education">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">06 / Education</p>
+          <h2>My journey so far</h2>
+          <p class="lead" style="margin-bottom:0">Where I study and where I am going.</p>
+        </div>
+        <div class="timeline">
+          <div class="item">
+            <p class="when">[ADD YEARS]</p>
+            <h3>SOLICODE, Morocco</h3>
+            <p>Training in web development: HTML5, CSS3, JavaScript, PHP, Node.js, Express.js, SQLite and Git/GitHub.
+            </p>
+          </div>
+          <div class="item">
+            <p class="when">[ADD YEAR]</p>
+            <h3>Baccalaureate (Bac)</h3>
+            <p>Secondary school diploma, Morocco. <!-- EDIT: add your stream/option if you want --></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. CERTIFICATIONS & LEARNING ================= -->
+    <section class="section reveal" id="learning">
+      <div class="container">
+        <p class="eyebrow">07 / Certifications &amp; learning</p>
+        <h2>How I keep learning</h2>
+
+        <div class="two-col" style="margin-top:32px">
+          <div>
+            <p class="label" style="margin-top:0">Certifications</p>
+            <div class="empty-box">
+              No certifications to show yet. They will appear here only once I have earned them.
+              <!-- EDIT: add a certification here only when you have the proof -->
+            </div>
+          </div>
+          <div>
+            <p class="label" style="margin-top:0">Learning platforms</p>
+            <div class="tags">
+              <span class="tag">Cisco Networking Academy</span><span class="tag">TryHackMe</span><span class="tag">Hack
+                The Box Academy</span>
+              <span class="tag">Fortinet Training Institute</span><span class="tag">Hacker101</span><span
+                class="tag">Mahara-Tech</span>
+            </div>
+            <p class="note">// Platforms I learn with. A platform in this list is not a certificate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. CONTENT CREATION (separate identity) ================= -->
+    <section class="section creator reveal" id="creator">
+      <div class="container two-col">
+        <div>
+          <span class="separator-note">Separate identity &middot; gaming &amp; content</span>
+          <p class="eyebrow">08 / Content creation</p>
+          <h2>Endure_AN10</h2>
+          <p class="lead" style="margin-bottom:24px">Outside of cybersecurity and development, I have a creative side:
+            gaming and digital content. It is a separate brand from my professional profile.</p>
+
+          <p class="label">Content interests</p>
+          <div class="tags">
+            <span class="tag">Gaming</span><span class="tag">Gameplay</span><span class="tag">Reactions</span><span
+              class="tag">Storytime</span>
+            <span class="tag">Lifestyle</span><span class="tag">Vlogs</span><span class="tag">Gaming competitions</span>
+            <span class="tag">Live streaming</span><span class="tag">Technology content</span>
+          </div>
+
+          <p class="label">Platforms</p>
+          <div class="contact-row"><span class="k">YouTube</span><a href="https://www.youtube.com/@Endure_AN">Endure_AN10</a></div>
+          <div class="contact-row"><span class="k">Instagram</span><a
+              href="https://www.instagram.com/endure_an10/">endure_an10</a></div>
+          <div class="contact-row"><span class="k">TikTok</span><a href="https://www.tiktok.com/@endure_an1">Endure_AN</a></div>
+          <div class="contact-row"><span class="k">Kick</span><a href="https://kick.com/endure-an10">Endure_AN10</a></div>
+          <div class="contact-row"><span class="k">Twitch</span><a href="https://www.twitch.tv/endure_an10">endure_an10</a></div>
+        </div>
+        <img class="creator-img" src="Assets/images/endure-an10.jpg" alt="Endure AN10 gaming brand portrait"
+          loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ================= 10. INTERNATIONAL GOALS ================= -->
+    <section class="section reveal" id="goals">
+      <div class="container">
+        <p class="eyebrow">09 / International goals</p>
+        <h2>Where I want to go</h2>
+        <p class="lead">These are goals and interests. I do not claim any qualification, selection or job that I have
+          not obtained.</p>
+
+        <div class="two-col">
+          <div>
+            <p class="label" style="margin-top:0">Roles I am aiming for</p>
+            <div class="tags">
+              <span class="tag green">Junior Cybersecurity Analyst</span><span class="tag green">SOC Analyst - Level
+                1</span>
+              <span class="tag green">Cybersecurity Intern</span><span class="tag green">Junior IT Support
+                Specialist</span>
+              <span class="tag green">Junior Web Developer</span><span class="tag green">Ethical Hacker</span>
+              <span class="tag green">Penetration Tester</span>
+            </div>
+
+            <p class="label">Community &amp; events</p>
+            <ul class="checklist">
+              <li>International technology events and conferences</li>
+              <li>Cybersecurity competitions</li>
+              <li>AI and cybersecurity discussions</li>
+              <li>International learning opportunities</li>
+              <li>Youth opportunities in Morocco</li>
+              <li>MEDays Forum: a space where I follow questions about AI-powered cyberattacks and critical
+                infrastructure protection</li>
+            </ul>
+          </div>
+          <div>
+            <p class="label" style="margin-top:0">Long-term goals</p>
+            <ul class="checklist">
+              <li>Develop advanced cybersecurity skills</li>
+              <li>Take part in international cybersecurity competitions</li>
+              <li>Explore the International Cybersecurity Olympiad (ICO) 2027</li>
+              <li>Build a career in cybersecurity and technology</li>
+              <li>Become a Technology and Cybersecurity Advocate</li>
+              <li>Represent Morocco in international technology opportunities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 11. CONTACT ================= -->
+    <section class="section alt reveal" id="contact">
+      <div class="container" style="max-width:760px">
+        <p class="eyebrow">10 / Contact</p>
+        <h2>Let us talk</h2>
+        <p class="lead">Interested in technology, cybersecurity or a collaboration? Reach out.</p>
+
+        <div class="contact-row"><span class="k">Email</span><a href="#">anasfatihi109@gmail.com</a></div>
+        <div class="contact-row"><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/anas-fatihi-b104b1448/" href="#">Anas Fatihi</a></div>
+        <div class="contact-row"><span class="k">GitHub</span><a href="https://github.com/anasshadow1">anasshadow1</a></div>
+        <div class="contact-row"><span class="k">Instagram</span><a href="https://www.instagram.com/endure_an10/">endure_an10</a></div>
+        <p class="note">// To show your real links, edit the CONFIG block at the top of Assets/app.js</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Anas Fatihi</span>
+      <span>Morocco &middot; Cybersecurity | AI | Web Development</span>
+    </div>
+  </footer>
+
+  <script type="module" src="Assets/app.js"></script>
+</body>
+
 </html>
